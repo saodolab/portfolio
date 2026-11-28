@@ -9,7 +9,8 @@
     --first-color-alt: hsl(90, 78%, 64%);
     --title-color: hsl(0, 0%, 4%);
     --black-color: hsl(227, 25%, 11%);
-    --body-color: hsl(260, 9%, 94%);
+    /*--body-color: hsl(260, 9%, 94%);*/
+    --body-color: #fff;
 
     /*========== Font and typography ==========*/
     /*0.5rem = 8px | 1rem = 16px ...*/
